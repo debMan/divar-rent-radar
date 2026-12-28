@@ -67,7 +67,7 @@ Image versions omit build metadata such as `+build.7`. Tags like `1.2.3`, `v1`
 and `v1.02.3` are ignored.
 
 Once the package is [available to your account or public](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-container-registry),
-set `RADAR_IMAGE=ghcr.io/alighaffari3000/divar-rent-radar:latest` in `.env` and
+set `RADAR_IMAGE=ghcr.io/debMan/divar-rent-radar:latest` in `.env` and
 run `docker compose up --pull always --no-build -d`. For a fork, use its lowercase
 owner and repository name.
 
@@ -93,7 +93,7 @@ Over twenty optional filters, all off by default — nothing you leave blank is 
 sent to Divar. Highlights:
 
 | Filter | Note |
-|---|---|
+| --- | --- |
 | Real photos only | Divar asks advertisers whether the photos are of the actual property. ~29% say no. |
 | Owner only | Excludes real-estate agencies. |
 | Listing freshness | 3h / 12h / 1d / 3d / 7d |
@@ -268,7 +268,7 @@ docker compose up --build --wait
 `v1` و `v1.02.3` نادیده گرفته می‌شوند.
 
 پس از انتشار و دریافت دسترسی، در `.env` مقدار
-`RADAR_IMAGE=ghcr.io/alighaffari3000/divar-rent-radar:latest` را بگذارید و
+`RADAR_IMAGE=ghcr.io/debMan/divar-rent-radar:latest` را بگذارید و
 `docker compose up --pull always --no-build -d` را اجرا کنید. برای فورک، نام
 مالک و مخزن خودتان را با حروف کوچک جایگزین کنید.
 
@@ -294,7 +294,7 @@ python -m uvicorn web.app:app --port 8420
 دیوار فرستاده نمی‌شود. مهم‌ترین‌ها:
 
 | فیلتر | توضیح |
-|---|---|
+| --- | --- |
 | فقط عکس واقعی | دیوار از آگهی‌دهنده می‌پرسد عکس‌ها مال همین ملک است یا نه. حدود ۲۹٪ می‌گویند نه. |
 | فقط مالک | آگهی‌های مشاور املاک حذف می‌شوند. |
 | تازگی آگهی | ۳ ساعت / ۱۲ ساعت / ۱ روز / ۳ روز / ۷ روز |
